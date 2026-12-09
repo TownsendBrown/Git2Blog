@@ -43,8 +43,6 @@ The app separates model operations, view presentation, and controller coordinati
 
 The existing async/await networking is retained. It goes beyond the callback syntax demonstrated in the lectures, but keeps requests in the model layer and UI updates on the main actor. Post downloads use a simple loop. Storage and networking protocols allow the controllers to be tested without Keychain access or GitHub credentials.
 
-See [the architecture walkthrough](docs/Architecture.md) for a concrete event flow and the classroom resource references. The refactor was developed with AI assistance.
-
 ## Configure GitHub sign-in once
 
 GitHub requires a registered OAuth application. You supply its public **Client ID**, never a client secret. The ID can be entered in the app; no source changes or server are necessary.
